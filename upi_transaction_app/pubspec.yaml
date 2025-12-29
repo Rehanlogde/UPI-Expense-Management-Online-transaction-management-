@@ -1,0 +1,33 @@
+name: readingmsg
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+# 🔹 THIS MUST BE AT TOP LEVEL (VERY IMPORTANT)
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/appicon.jpg"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_sms_inbox: ^1.0.3
+  permission_handler: ^11.3.1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.11.0
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/appicon.jpg
